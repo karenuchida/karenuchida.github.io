@@ -37,16 +37,11 @@
         </div>
     </section>
 
-    <!-- ── CV TOGGLE ── -->
-    <div id="cv" class="cv-toggle-bar">
-        <button id="btn-text" class="cv-btn active" onclick="showView('text')">Text Only</button>
-        <button id="btn-interactive" class="cv-btn" onclick="showView('interactive')">Interactive</button>
-    </div>
 
     <!-- ════════════════════════════════════════
          TEXT ONLY VIEW
     ════════════════════════════════════════ -->
-    <div id="view-text">
+    <div id="cv">
         <div class="cv-content">
 
         <h2>Research Experiences</h2>
@@ -435,124 +430,9 @@
         </ul>
 
         </div>
-    </div><!-- end #view-text -->
+    </div><!-- end #cv -->
 
 
-    <!-- ════════════════════════════════════════
-         INTERACTIVE VIEW — images only
-    ════════════════════════════════════════ -->
-    <div id="view-interactive" style="display:none">
-        <div class="cv-content">
-
-        <h2>Research Experiences</h2>
-
-        <div class="gallery-featured">
-            <img src="images/tsl.jpg" alt="The Sainsbury Laboratory">
-        </div>
-        <div class="image-gallery">
-            <img src="images/slcu.jpg" alt="Sainsbury Laboratory Cambridge University">
-            <img src="images/fabio.jpg" alt="FA Bio">
-            <img src="images/kew.jpg" alt="Kew Gardens">
-            <img src="images/betterdairy.jpg" alt="Better Dairy">
-            <img src="images/grad-mphil.jpg" alt="MPhil graduation, University of Cambridge">
-            <img src="images/grad-bsc.jpg" alt="BSc graduation, Imperial College London">
-        </div>
-
-        <h2>Education</h2>
-
-        <div class="timeline">
-
-            <div class="timeline-year">2026</div>
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="edu-card">
-                    <h3>PhD Program in Science and Policy</h3>
-                    <p class="edu-place">ETH Zurich · Sep 2026 – present · Zürich 🇨🇭</p>
-                    <ul>
-                        <li>Courses: Stakeholder Engagement; Light Microscopy Fundamentals; German A1</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="timeline-year">2024</div>
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="edu-card">
-                    <h3>MPhil in Biological Sciences (Crop Science) by advanced study</h3>
-                    <p class="edu-place">University of Cambridge · Oct 2024 – Aug 2025 · Cambridge 🇬🇧</p>
-                    <ul>
-                        <li>Distinction</li>
-                        <li>Extended essay: “The phyllosphere microbiome and its applications in sustainable agriculture” (<a href="https://doi.org/10.5281/zenodo.17267498" target="_blank">doi:10.5281/zenodo.17267498</a>)</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="timeline-year">2021</div>
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="edu-card">
-                    <h3>BSc Biochemistry</h3>
-                    <p class="edu-place">Imperial College London · Oct 2021 – Jun 2024 · London 🇬🇧</p>
-                    <ul>
-                        <li>Upper Second Class Honours</li>
-                        <li>Tutored dissertation: “Behind the skin of fruit ripening”</li>
-                    </ul>
-                </div>
-            </div>
-
-            <div class="timeline-year">2017</div>
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="edu-card">
-                    <h3>International Baccalaureate Diploma</h3>
-                    <p class="edu-place">Yokohama International School · Aug 2017 – May 2021 · Kanagawa 🇯🇵</p>
-                    <ul>
-                        <li>Global Citizenship Diploma with Distinction</li>
-                    </ul>
-                </div>
-            </div>
-
-        </div>
-
-        <h2>Publication</h2>
-        <p class="pub">Song, S., Pai, H., <strong>Uchida, K.</strong> &amp; Nobori, T. (2026) Nutrients as signals that spatially organize plant–microbe interactions. <em>Current Opinion in Plant Biology</em> 93, 102939. <a href="https://doi.org/10.1016/j.pbi.2026.102939" target="_blank">doi:10.1016/j.pbi.2026.102939</a></p>
-
-        <h2>Posters and Talks</h2>
-        <ul>
-            <li><strong>The Sainsbury Laboratory Student Annual Meeting</strong> · Talk · “Dual-PHYTOMap for visualising plant-microbiome interactions” (Apr 2026)</li>
-            <li><strong>MSc Global Plant Health</strong> · Guest lecture · 10-minute lecture on mycorrhizal symbiosis (Apr 2026)</li>
-            <li><strong>Norwich-Cambridge Science Symposium 2025</strong> · Poster · “Exploring the construct-dependent phenotypes of FOLD effectors” (Sep 2025)</li>
-            <li><strong>MPhil Biological Sciences poster symposium</strong> · Poster · “The role of the carbohydrate-binding motif of FOLD effectors during mycorrhizal symbiosis” (Apr 2025)</li>
-            <li><strong>Hughes Hall Three Minute Thesis Competition</strong> · Talk · “How do plants and fungi communicate with each other?” (Feb 2025)</li>
-        </ul>
-
-        <h2>Awards</h2>
-        <ul>
-            <li><strong>Best Talk Prize</strong> · The Sainsbury Laboratory Student Annual Meeting (Apr 2026)</li>
-            <li><strong>Johnston Prize</strong> · Hughes Hall, University of Cambridge (Oct 2025)</li>
-            <li><strong>Poster Prize</strong> · Norwich-Cambridge Science Symposium 2025 (Sep 2025)</li>
-        </ul>
-
-        <h2>Other Experiences</h2>
-        <ul>
-            <li>YouTube channel: <a href="https://www.youtube.com/@renssliceoflife" target="_blank">ren’s slice of life</a> (Sep 2021 – present)</li>
-            <li>Organising committee member: Norwich-Cambridge Science Symposium 2026 (Jan – Jul 2026)</li>
-            <li>Science outreach volunteer: Microbe Zoo, Royal Society Summer Science Exhibition (Jul 2026)</li>
-            <li>Science outreach volunteer: The Sainsbury Laboratory and Microbe Zoo, Norwich Science Festival (Feb 2026)</li>
-            <li>Organising committee member: Plants @ Cambridge Botanicon 2025 (Jan – Jul 2025)</li>
-            <li>Communications and social media officer: Hughes Hall June Event 2025 (Jan – Jun 2025)</li>
-            <li>Welcome host and Family Sundays volunteer: Royal Opera House (Jul 2023 – Jun 2024)</li>
-        </ul>
-
-        <h2>Languages</h2>
-        <ul>
-            <li>English (native)</li>
-            <li>Japanese (speaking)</li>
-            <li>Spanish (elementary)</li>
-        </ul>
-
-        </div>
-    </div><!-- end #view-interactive -->
 
     <script>
         // ── Section tracker: nav links built from the visible view's headings ──
@@ -561,8 +441,7 @@
         let heads = [];
 
         function buildNav() {
-            const view = document.getElementById('view-text').style.display === 'none' ? '#view-interactive' : '#view-text';
-            heads = [...document.querySelectorAll(view + ' h2')];
+            heads = [...document.querySelectorAll('#cv h2')];
             nav.innerHTML = '';
             heads.forEach(h => {
                 const a = document.createElement('a');
@@ -587,13 +466,6 @@
 
         window.addEventListener('scroll', track, { passive: true });
 
-        function showView(view) {
-            document.getElementById('view-text').style.display        = view === 'text'        ? 'block' : 'none';
-            document.getElementById('view-interactive').style.display = view === 'interactive' ? 'block' : 'none';
-            document.getElementById('btn-text').classList.toggle('active',        view === 'text');
-            document.getElementById('btn-interactive').classList.toggle('active', view === 'interactive');
-            buildNav();
-        }
 
         buildNav();
     </script>
