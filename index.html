@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karen Uchida</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ── STICKY NAV ── -->
+    <nav id="navbar">
+        <a href="#" class="nav-logo">KU</a>
+        <div class="nav-links" id="section-nav"></div>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section id="about">
+        <h1>KAREN UCHIDA</h1>
+        <div class="contact-links" id="contact">
+            <a href="mailto:kuchida@micro.biol.ethz.ch" class="contact-btn">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7L12 13.5 2 7"/></svg>
+                kuchida@micro.biol.ethz.ch
+            </a>
+            <a href="https://www.linkedin.com/in/karenuchida/" class="contact-btn" target="_blank">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+                Karen Uchida
+            </a>
+            <a href="https://orcid.org/0009-0004-1867-7658" class="contact-btn" target="_blank">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="2"/><rect x="7" y="10" width="2" height="7"/><circle cx="8" cy="7.3" r="1.2"/><path d="M11 7h3.2a5 5 0 010 10H11zm2 1.9v6.2h1.2a3.1 3.1 0 000-6.2z"/></svg>
+                ORCID
+            </a>
+            <a href="https://www.youtube.com/@renssliceoflife" class="contact-btn" target="_blank">
+                <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                @renssliceoflife
+            </a>
+        </div>
+    </section>
+
+    <!-- ── CV TOGGLE ── -->
+    <div id="cv" class="cv-toggle-bar">
+        <button id="btn-text" class="cv-btn active" onclick="showView('text')">Text Only</button>
+        <button id="btn-interactive" class="cv-btn" onclick="showView('interactive')">Interactive</button>
+    </div>
+
+    <!-- ════════════════════════════════════════
+         TEXT ONLY VIEW
+    ════════════════════════════════════════ -->
+    <div id="view-text">
+        <div class="cv-content">
+
+        <h2>Research Experiences</h2>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>PhD candidate · Vorholt group</h3>
+                    <span class="entry-meta">Sep 2026 – present</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Institute of Microbiology, ETH Zurich</span>
+                    <span class="entry-meta">Zürich 🇨🇭</span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Adapting spatial biology techniques to study plant-microbiome interactions on <em>Arabidopsis</em> leaves</li>
+            </ul>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Research intern · Nobori group</h3>
+                    <span class="entry-meta">Sep 2025 – Aug 2026</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">The Sainsbury Laboratory</span>
+                    <span class="entry-meta">Norwich 🇬🇧</span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Adapted PHYTOMap to spatially map plant-microbiome interactions in <em>Arabidopsis</em> roots</li>
+                <li>Performed root-microbiome interaction studies using synthetic communities</li>
+            </ul>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>MPhil researcher · Schornack group</h3>
+                    <span class="entry-meta">Oct 2024 – Jun 2025</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Sainsbury Laboratory Cambridge University</span>
+                    <span class="entry-meta">Cambridge 🇬🇧</span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Thesis: “Understanding and improving arbuscular mycorrhizal symbiosis through fungal effector studies”</li>
+            </ul>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Summer intern · Microbial collection team</h3>
+                    <span class="entry-meta">Jul – Sep 2024</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">FA Bio</span>
+                    <span class="entry-meta">Harpenden 🇬🇧</span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Isolated fungi from agricultural soils and took part in inventory management</li>
+            </ul>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Undergraduate researcher · Conservation Genetics and Molecular Ecology</h3>
+                    <span class="entry-meta">Mar – Jun 2024</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Jodrell Laboratory, Royal Botanic Gardens, Kew</span>
+                    <span class="entry-meta">London 🇬🇧</span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Thesis: “Effects of atmospheric pollution on mycorrhizae of <em>Juncus</em>”</li>
+                <li>Supervisor: Professor Martin Bidartondo</li>
+            </ul>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Summer intern · Downstream processing</h3>
+                    <span class="entry-meta">Jul – Sep 2023</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Better Dairy</span>
+                    <span class="entry-meta">London 🇬🇧</span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Optimised protocols for bulk protein purification</li>
+            </ul>
+        </div>
+
+        <h2>Education</h2>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>PhD Program in Science and Policy</h3>
+                    <span class="entry-meta">Sep 2026 – present</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">ETH Zurich</span>
+                    <span class="entry-meta">Zürich 🇨🇭</span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Courses: Stakeholder Engagement; Light Microscopy Fundamentals; German A1</li>
+            </ul>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>MPhil in Biological Sciences (Crop Science) by advanced study</h3>
+                    <span class="entry-meta">Oct 2024 – Aug 2025</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">University of Cambridge</span>
+                    <span class="entry-meta">Cambridge 🇬🇧</span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Distinction</li>
+                <li>Extended essay: “The phyllosphere microbiome and its applications in sustainable agriculture” (<a href="https://doi.org/10.5281/zenodo.17267498" target="_blank">doi:10.5281/zenodo.17267498</a>)</li>
+            </ul>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>BSc Biochemistry</h3>
+                    <span class="entry-meta">Oct 2021 – Jun 2024</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Imperial College London</span>
+                    <span class="entry-meta">London 🇬🇧</span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Upper Second Class Honours</li>
+                <li>Tutored dissertation: “Behind the skin of fruit ripening”</li>
+            </ul>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>International Baccalaureate Diploma</h3>
+                    <span class="entry-meta">Aug 2017 – May 2021</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Yokohama International School</span>
+                    <span class="entry-meta">Kanagawa 🇯🇵</span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Global Citizenship Diploma with Distinction</li>
+            </ul>
+        </div>
+
+        <h2>Publication</h2>
+
+        <div class="cv-entry">
+            <p class="pub">Song, S., Pai, H., <strong>Uchida, K.</strong> &amp; Nobori, T. (2026) Nutrients as signals that spatially organize plant–microbe interactions. <em>Current Opinion in Plant Biology</em> 93, 102939. <a href="https://doi.org/10.1016/j.pbi.2026.102939" target="_blank">doi:10.1016/j.pbi.2026.102939</a></p>
+        </div>
+
+        <h2>Posters and Talks</h2>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>The Sainsbury Laboratory Student Annual Meeting</h3>
+                    <span class="entry-meta">Apr 2026</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Talk · “Dual-PHYTOMap for visualising plant-microbiome interactions”</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>MSc Global Plant Health</h3>
+                    <span class="entry-meta">Apr 2026</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Guest lecture · 10-minute lecture on mycorrhizal symbiosis</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Norwich-Cambridge Science Symposium 2025</h3>
+                    <span class="entry-meta">Sep 2025</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Poster · “Exploring the construct-dependent phenotypes of FOLD effectors”</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>MPhil Biological Sciences poster symposium</h3>
+                    <span class="entry-meta">Apr 2025</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Poster · “The role of the carbohydrate-binding motif of FOLD effectors during mycorrhizal symbiosis”</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Hughes Hall Three Minute Thesis Competition</h3>
+                    <span class="entry-meta">Feb 2025</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Talk · “How do plants and fungi communicate with each other?”</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <h2>Awards</h2>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Best Talk Prize</h3>
+                    <span class="entry-meta">Apr 2026</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">The Sainsbury Laboratory Student Annual Meeting</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Johnston Prize</h3>
+                    <span class="entry-meta">Oct 2025</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Hughes Hall, University of Cambridge</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Poster Prize</h3>
+                    <span class="entry-meta">Sep 2025</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Norwich-Cambridge Science Symposium 2025</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <h2>Other Experiences</h2>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>YouTube channel</h3>
+                    <span class="entry-meta">Sep 2021 – present</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place"><a href="https://www.youtube.com/@renssliceoflife" target="_blank">ren’s slice of life</a></span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+            <ul class="entry-details">
+                <li>Film and edit inline skating videos and vlogs on life as a research student (DaVinci Resolve, Insta360)</li>
+            </ul>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Organising committee member</h3>
+                    <span class="entry-meta">Jan – Jul 2026</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Norwich-Cambridge Science Symposium 2026</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Science outreach volunteer</h3>
+                    <span class="entry-meta">Jul 2026</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Microbe Zoo, Royal Society Summer Science Exhibition</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Science outreach volunteer</h3>
+                    <span class="entry-meta">Feb 2026</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">The Sainsbury Laboratory and Microbe Zoo, Norwich Science Festival</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Organising committee member</h3>
+                    <span class="entry-meta">Jan – Jul 2025</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Plants @ Cambridge Botanicon 2025</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Communications and social media officer</h3>
+                    <span class="entry-meta">Jan – Jun 2025</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Hughes Hall June Event 2025</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="cv-entry">
+            <div class="entry-block">
+                <div class="entry-subrow">
+                    <h3>Welcome host and Family Sundays volunteer</h3>
+                    <span class="entry-meta">Jul 2023 – Jun 2024</span>
+                </div>
+                <div class="entry-subrow">
+                    <span class="entry-place">Royal Opera House</span>
+                    <span class="entry-meta"></span>
+                </div>
+            </div>
+        </div>
+
+        <h2>Languages</h2>
+        <ul>
+            <li>English (native)</li>
+            <li>Japanese (speaking)</li>
+            <li>Spanish (elementary)</li>
+        </ul>
+
+        </div>
+    </div><!-- end #view-text -->
+
+
+    <!-- ════════════════════════════════════════
+         INTERACTIVE VIEW — images only
+    ════════════════════════════════════════ -->
+    <div id="view-interactive" style="display:none">
+        <div class="cv-content">
+
+        <h2>Research Experiences</h2>
+
+        <div class="gallery-featured">
+            <img src="images/tsl.jpg" alt="The Sainsbury Laboratory">
+        </div>
+        <div class="image-gallery">
+            <img src="images/slcu.jpg" alt="Sainsbury Laboratory Cambridge University">
+            <img src="images/fabio.jpg" alt="FA Bio">
+            <img src="images/kew.jpg" alt="Kew Gardens">
+            <img src="images/betterdairy.jpg" alt="Better Dairy">
+            <img src="images/grad-mphil.jpg" alt="MPhil graduation, University of Cambridge">
+            <img src="images/grad-bsc.jpg" alt="BSc graduation, Imperial College London">
+        </div>
+
+        <h2>Education</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-year">2026</div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="edu-card">
+                    <h3>PhD Program in Science and Policy</h3>
+                    <p class="edu-place">ETH Zurich · Sep 2026 – present · Zürich 🇨🇭</p>
+                    <ul>
+                        <li>Courses: Stakeholder Engagement; Light Microscopy Fundamentals; German A1</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-year">2024</div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="edu-card">
+                    <h3>MPhil in Biological Sciences (Crop Science) by advanced study</h3>
+                    <p class="edu-place">University of Cambridge · Oct 2024 – Aug 2025 · Cambridge 🇬🇧</p>
+                    <ul>
+                        <li>Distinction</li>
+                        <li>Extended essay: “The phyllosphere microbiome and its applications in sustainable agriculture” (<a href="https://doi.org/10.5281/zenodo.17267498" target="_blank">doi:10.5281/zenodo.17267498</a>)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-year">2021</div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="edu-card">
+                    <h3>BSc Biochemistry</h3>
+                    <p class="edu-place">Imperial College London · Oct 2021 – Jun 2024 · London 🇬🇧</p>
+                    <ul>
+                        <li>Upper Second Class Honours</li>
+                        <li>Tutored dissertation: “Behind the skin of fruit ripening”</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="timeline-year">2017</div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="edu-card">
+                    <h3>International Baccalaureate Diploma</h3>
+                    <p class="edu-place">Yokohama International School · Aug 2017 – May 2021 · Kanagawa 🇯🇵</p>
+                    <ul>
+                        <li>Global Citizenship Diploma with Distinction</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+
+        <h2>Publication</h2>
+        <p class="pub">Song, S., Pai, H., <strong>Uchida, K.</strong> &amp; Nobori, T. (2026) Nutrients as signals that spatially organize plant–microbe interactions. <em>Current Opinion in Plant Biology</em> 93, 102939. <a href="https://doi.org/10.1016/j.pbi.2026.102939" target="_blank">doi:10.1016/j.pbi.2026.102939</a></p>
+
+        <h2>Posters and Talks</h2>
+        <ul>
+            <li><strong>The Sainsbury Laboratory Student Annual Meeting</strong> · Talk · “Dual-PHYTOMap for visualising plant-microbiome interactions” (Apr 2026)</li>
+            <li><strong>MSc Global Plant Health</strong> · Guest lecture · 10-minute lecture on mycorrhizal symbiosis (Apr 2026)</li>
+            <li><strong>Norwich-Cambridge Science Symposium 2025</strong> · Poster · “Exploring the construct-dependent phenotypes of FOLD effectors” (Sep 2025)</li>
+            <li><strong>MPhil Biological Sciences poster symposium</strong> · Poster · “The role of the carbohydrate-binding motif of FOLD effectors during mycorrhizal symbiosis” (Apr 2025)</li>
+            <li><strong>Hughes Hall Three Minute Thesis Competition</strong> · Talk · “How do plants and fungi communicate with each other?” (Feb 2025)</li>
+        </ul>
+
+        <h2>Awards</h2>
+        <ul>
+            <li><strong>Best Talk Prize</strong> · The Sainsbury Laboratory Student Annual Meeting (Apr 2026)</li>
+            <li><strong>Johnston Prize</strong> · Hughes Hall, University of Cambridge (Oct 2025)</li>
+            <li><strong>Poster Prize</strong> · Norwich-Cambridge Science Symposium 2025 (Sep 2025)</li>
+        </ul>
+
+        <h2>Other Experiences</h2>
+        <ul>
+            <li>YouTube channel: <a href="https://www.youtube.com/@renssliceoflife" target="_blank">ren’s slice of life</a> (Sep 2021 – present)</li>
+            <li>Organising committee member: Norwich-Cambridge Science Symposium 2026 (Jan – Jul 2026)</li>
+            <li>Science outreach volunteer: Microbe Zoo, Royal Society Summer Science Exhibition (Jul 2026)</li>
+            <li>Science outreach volunteer: The Sainsbury Laboratory and Microbe Zoo, Norwich Science Festival (Feb 2026)</li>
+            <li>Organising committee member: Plants @ Cambridge Botanicon 2025 (Jan – Jul 2025)</li>
+            <li>Communications and social media officer: Hughes Hall June Event 2025 (Jan – Jun 2025)</li>
+            <li>Welcome host and Family Sundays volunteer: Royal Opera House (Jul 2023 – Jun 2024)</li>
+        </ul>
+
+        <h2>Languages</h2>
+        <ul>
+            <li>English (native)</li>
+            <li>Japanese (speaking)</li>
+            <li>Spanish (elementary)</li>
+        </ul>
+
+        </div>
+    </div><!-- end #view-interactive -->
+
+    <script>
+        // ── Section tracker: nav links built from the visible view's headings ──
+        const SHORT = { 'Research Experiences': 'Research', 'Posters and Talks': 'Talks', 'Other Experiences': 'Other' };
+        const nav = document.getElementById('section-nav');
+        let heads = [];
+
+        function buildNav() {
+            const view = document.getElementById('view-text').style.display === 'none' ? '#view-interactive' : '#view-text';
+            heads = [...document.querySelectorAll(view + ' h2')];
+            nav.innerHTML = '';
+            heads.forEach(h => {
+                const a = document.createElement('a');
+                a.href = '#';
+                a.textContent = SHORT[h.textContent] || h.textContent;
+                a.onclick = e => { e.preventDefault(); h.scrollIntoView({ behavior: 'smooth' }); };
+                nav.appendChild(a);
+            });
+            track();
+        }
+
+        function track() {
+            document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 40);
+            const line = document.getElementById('navbar').offsetHeight + 40;
+            let cur = -1;
+            heads.forEach((h, i) => { if (h.getBoundingClientRect().top <= line) cur = i; });
+            if (cur >= 0 && window.innerHeight + window.scrollY >= document.body.scrollHeight - 2) cur = heads.length - 1;
+            [...nav.children].forEach((a, i) => a.classList.toggle('active', i === cur));
+            const act = nav.children[cur];
+            if (act) nav.scrollLeft = act.offsetLeft - nav.clientWidth / 2 + act.offsetWidth / 2;
+        }
+
+        window.addEventListener('scroll', track, { passive: true });
+
+        function showView(view) {
+            document.getElementById('view-text').style.display        = view === 'text'        ? 'block' : 'none';
+            document.getElementById('view-interactive').style.display = view === 'interactive' ? 'block' : 'none';
+            document.getElementById('btn-text').classList.toggle('active',        view === 'text');
+            document.getElementById('btn-interactive').classList.toggle('active', view === 'interactive');
+            buildNav();
+        }
+
+        buildNav();
+    </script>
+
+</body>
+</html>
